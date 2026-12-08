@@ -101,3 +101,5 @@ valeur retenue.
 - Le pont propose aussi un flux (Server-Sent Events) ; cette intégration
   l'interroge plutôt toutes les 10 secondes.
 - Un pont par intégration.
+
+IOmeter et son logo sont des marques de NEOmeter GmbH. Cette intégration est non officielle, sans lien avec NEOmeter GmbH ni approuvée par NEOmeter GmbH.

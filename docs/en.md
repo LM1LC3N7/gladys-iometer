@@ -99,3 +99,5 @@ reference of the consumption index and the value held back.
 - The bridge also offers a stream (Server-Sent Events); this integration polls
   every 10 seconds instead.
 - One bridge per integration.
+
+IOmeter and its logo are trademarks of NEOmeter GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by NEOmeter GmbH.

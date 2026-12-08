@@ -20,3 +20,5 @@ npm run lint && npm run format:check
 ```
 
 License: Apache-2.0.
+
+IOmeter and its logo are trademarks of NEOmeter GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by NEOmeter GmbH.

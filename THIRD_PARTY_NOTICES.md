@@ -48,3 +48,5 @@ SOFTWARE.
 `src/guard.js` (the plausibility guard of the billed index) and the structure
 of `src/app.js` come from <https://github.com/LM1LC3N7/gladys-p1-monitor>,
 Apache-2.0, like this integration.
+
+IOmeter and its logo are trademarks of NEOmeter GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by NEOmeter GmbH.

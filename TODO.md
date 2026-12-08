@@ -66,3 +66,4 @@
 - mDNS: only listed in the status when no address is set; never taken by
   itself (the user enters it).
 - Categories: `energy` only.
+- 2026-12-08 — Logo: permitted; header logo of https://www.iometer.de/ (https://www.iometer.de/cdn/shop/files/logo_IOmeter_neu.png, 968x311, copied as is to assets/logo.png); https://www.iometer.de/impressum/ and https://www.iometer.de/policies/terms-of-service have no clause on logos or marks; no brand or press page found; holder read in the Impressum: NEOmeter GmbH.
